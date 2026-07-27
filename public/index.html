@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image To Email</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Image To Email</h1>
+    <p class="subtitle">הדביקו קישור ישיר לתמונה, והיא תישלח כקובץ מצורף למייל</p>
+
+    <form id="imageForm" novalidate>
+      <label for="imageUrl">קישור לתמונה</label>
+      <input
+        type="url"
+        id="imageUrl"
+        name="imageUrl"
+        placeholder="https://example.com/image.jpg"
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="sendBtn">שלח למייל</button>
+    </form>
+
+    <div id="loader" class="loader hidden" aria-hidden="true"></div>
+    <div id="messageArea" class="message hidden" role="status"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
