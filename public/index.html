@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Image To Email</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -21,6 +22,28 @@
         autocomplete="off"
         required
       />
+      <fieldset class="recipients">
+        <legend>שלח אל</legend>
+        <label class="radio">
+          <input type="radio" name="recipient" value="primary" checked />
+          <span dir="ltr">3254970@gmail.com</span>
+        </label>
+        <label class="radio">
+          <input type="radio" name="recipient" value="secondary" />
+          <span dir="ltr">8544068@gmail.com</span>
+        </label>
+      </fieldset>
+
+      <label for="apiKey">מפתח API</label>
+      <input
+        type="password"
+        id="apiKey"
+        name="apiKey"
+        placeholder="x-api-key"
+        autocomplete="off"
+        required
+      />
+
       <button type="submit" id="sendBtn">שלח למייל</button>
     </form>
 
